@@ -3,6 +3,10 @@
 
 A modern, responsive web application for intelligent document processing and analysis. Built with React, TypeScript, and cutting-edge UI libraries to provide a seamless experience for managing, viewing, and interacting with documents through AI-powered features.
 
+## 🚀 Live Demo
+
+Experience the application live: [https://ai-document-intelligence-dashboard.vercel.app/](https://ai-document-intelligence-dashboard.vercel.app/)
+
 ## ✨ Features
 
 - **Document Upload & Processing**: Securely upload documents with intelligent processing capabilities
